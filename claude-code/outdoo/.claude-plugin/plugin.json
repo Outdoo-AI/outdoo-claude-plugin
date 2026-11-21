@@ -1,0 +1,32 @@
+{
+  "name": "outdoo",
+  "version": "0.1.0",
+  "description": "Outdoo AI for Claude Code: calls, CRM pipeline, rep performance and roleplay practice via the Outdoo MCP server.",
+  "author": {
+    "name": "Outdoo AI",
+    "url": "https://www.outdoo.ai"
+  },
+  "homepage": "https://help.outdoo.ai/en/article/outdoo-mcp",
+  "keywords": [
+    "sales",
+    "revenue-intelligence",
+    "coaching",
+    "roleplay",
+    "crm"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Outdoo API key",
+      "description": "Created under Company Settings > Ecosystem > API & MCP. Choose Read-Only Access (MCP) unless you need more.",
+      "sensitive": true
+    },
+    "workspace_id": {
+      "type": "string",
+      "title": "Outdoo workspace ID",
+      "description": "Numeric ID under Company Settings > Workspaces (or workspaceId= in the Outdoo address bar)."
+    }
+  },
+  "license": "UNLICENSED",
+  "privacyPolicyUrl": "https://www.outdoo.ai/privacy-policy"
+}

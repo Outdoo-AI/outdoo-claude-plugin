@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "outdoo": {
+      "type": "http",
+      "url": "https://mcp.outdoo.ai/v1/mcp",
+      "headers": {
+        "x-api-key": "${user_config.api_key}",
+        "x-workspace-id": "${user_config.workspace_id}"
+      }
+    }
+  }
+}

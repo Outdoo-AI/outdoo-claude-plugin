@@ -1,0 +1,54 @@
+{
+  "manifest_version": "0.3",
+  "name": "outdoo",
+  "display_name": "Outdoo AI",
+  "version": "0.1.0",
+  "description": "Ask Claude about your Outdoo AI calls, CRM pipeline, rep performance and roleplay practice.",
+  "author": {
+    "name": "Outdoo AI",
+    "url": "https://www.outdoo.ai"
+  },
+  "homepage": "https://help.outdoo.ai/en/article/outdoo-mcp",
+  "support": "https://help.outdoo.ai",
+  "license": "UNLICENSED",
+  "server": {
+    "type": "node",
+    "entry_point": "node_modules/mcp-remote/dist/proxy.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/node_modules/mcp-remote/dist/proxy.js",
+        "https://mcp.outdoo.ai/v1/mcp",
+        "--header",
+        "x-api-key:${user_config.api_key}",
+        "--header",
+        "x-workspace-id:${user_config.workspace_id}"
+      ]
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Outdoo API key",
+      "description": "Company Settings > Ecosystem > API & MCP. Read-Only Access (MCP) is enough for most uses.",
+      "sensitive": true,
+      "required": true
+    },
+    "workspace_id": {
+      "type": "string",
+      "title": "Outdoo workspace ID",
+      "description": "Numeric ID from Company Settings > Workspaces.",
+      "required": true
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "icon": "icon.png"
+}

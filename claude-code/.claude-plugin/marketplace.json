@@ -1,0 +1,7 @@
+{
+  "name": "outdoo",
+  "owner": { "name": "Outdoo AI" },
+  "plugins": [
+    { "name": "outdoo", "source": "./outdoo", "description": "Outdoo AI calls, CRM, performance and roleplay data in Claude Code." }
+  ]
+}
