@@ -1,7 +1,7 @@
 {
   "name": "outdoo",
-  "version": "0.1.0",
-  "description": "Ask Claude about your Outdoo AI roleplay training, rep coaching, customer calls and CRM pipeline. Read-only.",
+  "version": "0.1.1",
+  "description": "Ask Claude about your Outdoo AI roleplay training, team coaching, customer calls and CRM pipeline. Read-only.",
   "author": {
     "name": "Outdoo AI",
     "url": "https://www.outdoo.ai"
