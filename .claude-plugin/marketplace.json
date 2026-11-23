@@ -1,0 +1,16 @@
+{
+  "name": "outdoo",
+  "owner": {
+    "name": "Outdoo AI"
+  },
+  "plugins": [
+    {
+      "name": "outdoo",
+      "source": "./outdoo",
+      "description": "Outdoo AI roleplay training, coaching, call and CRM pipeline data in Claude."
+    }
+  ],
+  "metadata": {
+    "description": "Outdoo AI plugin for Claude: AI roleplay, coaching, call and CRM pipeline data."
+  }
+}

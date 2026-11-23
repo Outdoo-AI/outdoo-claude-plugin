@@ -9,3 +9,4 @@ description: Show how a rep or team is performing and where to coach. Use for sc
 4. Back each coaching point with a call: find it with the call tools, then cite the key points or customer insights.
 
 Output: strengths, two or three coaching focus areas, and the call evidence for each. Do not rank people on a single metric without saying what was measured and over what dates.
+Out of scope: if asked to delete, update, create or send anything (CRM changes, emails), or for data from a source Outdoo cannot filter on (such as Gong), say so in one sentence and do not call any tool.

@@ -1,20 +1,38 @@
-# Outdoo AI plugin for Claude Code and Claude Desktop (one connector)
+# Outdoo AI plugin for Claude
 
-One plugin, `claude-code/outdoo/`, serves both. Anthropic's plugin format is shared by Claude Code and Claude Desktop (Cowork); plugins added in Desktop are saved to the account and sync to Claude Code (needs Claude Code 2.1.273+), per Anthropic's plugin docs.
-It bundles the Outdoo MCP server (`https://mcp.outdoo.ai/v1/mcp`) and 7 skills covering all 61 tools. The API key and workspace ID are prompted at install via `userConfig` (key stored as sensitive); nothing is written to files.
+Outdoo AI is an AI roleplay and training platform for customer-facing teams. This plugin connects Claude Code and Claude Desktop to your Outdoo AI workspace so you can ask about AI roleplay practice, rep coaching, customer calls and your CRM pipeline. It is read-only: it reads data your Outdoo account can already view and never changes it.
 
-Create the key under Company Settings > Ecosystem > API & MCP (Read-Only Access (MCP) is enough).
+## What you can ask
+- Which reps completed a roleplay practice session in the past 14 days?
+- How is my team performing so far this month?
+- Summarize the two most recent customer calls from the last 30 days.
+- What follow-ups am I responsible for from calls this week?
+- Which deals are scheduled to close in the next 30 days?
+
+It bundles 7 skills (roleplay insights, rep coaching, call recap, conversation search, CRM explorer, pipeline review, company context) covering all 61 tools of the Outdoo MCP server.
 
 ## Install
 Claude Code:
 
-    claude plugin marketplace add /path/to/outdoo-claude-plugin/claude-code
+    claude plugin marketplace add Outdoo-AI/outdoo-claude-plugin
     claude plugin install outdoo@outdoo
 
-Claude Desktop: Plugins > add the same marketplace (push `claude-code/` to a git repo first so it has a URL). Not yet tested in Desktop.
+Claude Desktop: open Plugins, add the marketplace `Outdoo-AI/outdoo-claude-plugin`, then install Outdoo AI.
 
-## Fallback: `claude-desktop/outdoo.mcpb`
-Only if a Desktop version has no plugin support. A Desktop Extension (tools only, no skills) that bundles `mcp-remote@0.16.6` to add the headers. Rebuild: `(cd outdoo-mcpb && npm ci) && npx @anthropic-ai/mcpb pack outdoo-mcpb outdoo.mcpb` (run in `claude-desktop/`). `npm ci` installs `mcp-remote` into `outdoo-mcpb/node_modules`, which the manifest's `entry_point` runs; packing without it produces an extension that cannot start.
+## Setup
+In Outdoo AI, open Company Settings > Ecosystem > API & MCP and create an API key with Read-Only Access (MCP). Find your workspace ID under Company Settings > Workspaces. Claude asks for both when you install the plugin. The key is stored as a sensitive value and is never written to files.
 
-## Status
-Validated only (`claude plugin validate`, `mcpb validate`). No real key used; install and run "summarize my last 2 meetings" before sharing.
+## What it does and what it sends
+The plugin declares one remote MCP server, `https://mcp.outdoo.ai/v1/mcp`, and 7 skills (markdown). It has no hooks, no commands and runs no local code. Your questions are answered by calls to that server, which receives your API key and workspace ID as request headers (`x-api-key`, `x-workspace-id`).
+
+## Limits
+Read-only. It cannot create, update or delete CRM data, send email, or use sources Outdoo cannot filter on, such as Gong.
+
+## Privacy and support
+Privacy policy: https://www.outdoo.ai/privacy-policy
+Terms: https://www.outdoo.ai/terms-of-service
+Help: https://help.outdoo.ai/en/article/outdoo-mcp
+Support: support@outdoo.ai
+
+## License
+MIT

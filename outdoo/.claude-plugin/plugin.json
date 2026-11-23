@@ -1,18 +1,19 @@
 {
   "name": "outdoo",
   "version": "0.1.0",
-  "description": "Outdoo AI for Claude Code: calls, CRM pipeline, rep performance and roleplay practice via the Outdoo MCP server.",
+  "description": "Ask Claude about your Outdoo AI roleplay training, rep coaching, customer calls and CRM pipeline. Read-only.",
   "author": {
     "name": "Outdoo AI",
     "url": "https://www.outdoo.ai"
   },
-  "homepage": "https://help.outdoo.ai/en/article/outdoo-mcp",
+  "homepage": "https://www.outdoo.ai",
   "keywords": [
-    "sales",
-    "revenue-intelligence",
-    "coaching",
-    "roleplay",
-    "crm"
+    "ai-roleplay",
+    "ai-training",
+    "ai-coaching",
+    "call-scoring",
+    "conversation-intelligence",
+    "crm-pipeline"
   ],
   "userConfig": {
     "api_key": {
@@ -27,6 +28,8 @@
       "description": "Numeric ID under Company Settings > Workspaces (or workspaceId= in the Outdoo address bar)."
     }
   },
-  "license": "UNLICENSED",
-  "privacyPolicyUrl": "https://www.outdoo.ai/privacy-policy"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.outdoo.ai/privacy-policy",
+  "displayName": "Outdoo AI",
+  "repository": "https://github.com/Outdoo-AI/outdoo-claude-plugin"
 }

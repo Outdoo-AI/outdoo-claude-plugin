@@ -9,3 +9,4 @@ description: Browse CRM accounts, contacts, deals, pipelines, stages, owners and
 - Metadata: `crms_get_all_pipelines`, `crms_get_all_stages`, `crms_get_all_owners`, `crms_get_crm_summary_statistics`, `crms_get_available_crm_custom_fields_and_enums`.
 
 Search by name first, then fetch by ID. Use small limits. All CRM tools are read-only; never say a record was changed.
+Out of scope: if asked to delete, update, create or send anything (CRM changes, emails), or for data from a source Outdoo cannot filter on (such as Gong), say so in one sentence and do not call any tool.
