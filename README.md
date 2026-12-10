@@ -20,10 +20,10 @@ Claude Code:
 Claude Desktop: open Plugins, add the marketplace `Outdoo-AI/outdoo-claude-plugin`, then install Outdoo AI.
 
 ## Setup
-In Outdoo AI, open Company Settings > Ecosystem > API & MCP and create an API key with Read-Only Access (MCP). Find your workspace ID under Company Settings > Workspaces. Claude asks for both when you install the plugin. The key is stored as a sensitive value and is never written to files.
+Install the plugin, then run `/mcp` in Claude Code (or open the Outdoo AI connector in Claude Desktop) and choose Authenticate. A browser window opens: sign in to Outdoo AI, pick a workspace and click Allow. No key is copied or stored in the plugin. Access is read-only, and you can disconnect any time under Settings > API & MCP > Connected apps in Outdoo AI.
 
 ## What it does and what it sends
-The plugin declares one remote MCP server, `https://mcp.outdoo.ai/v1/mcp`, and 7 skills (markdown). It has no hooks, no commands and runs no local code. Your questions are answered by calls to that server, which receives your API key and workspace ID as request headers (`x-api-key`, `x-workspace-id`).
+The plugin declares one remote MCP server, `https://mcp.outdoo.ai/v1/mcp`, and 7 skills (markdown). It has no hooks, no commands and runs no local code. Your questions are answered by calls to that server, which receives an OAuth access token you grant at sign-in (sent as a Bearer token).
 
 ## Limits
 Read-only. It reports team-level results and call-level coaching, and does not score or rank named people. It cannot create, update or delete CRM data, send email, or use sources Outdoo cannot filter on, such as Gong.

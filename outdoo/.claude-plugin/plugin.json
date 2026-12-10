@@ -1,6 +1,6 @@
 {
   "name": "outdoo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ask Claude about your Outdoo AI roleplay training, team coaching, customer calls and CRM pipeline. Read-only.",
   "author": {
     "name": "Outdoo AI",
@@ -15,19 +15,6 @@
     "conversation-intelligence",
     "crm-pipeline"
   ],
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "Outdoo API key",
-      "description": "Created under Company Settings > Ecosystem > API & MCP. Choose Read-Only Access (MCP) unless you need more.",
-      "sensitive": true
-    },
-    "workspace_id": {
-      "type": "string",
-      "title": "Outdoo workspace ID",
-      "description": "Numeric ID under Company Settings > Workspaces (or workspaceId= in the Outdoo address bar)."
-    }
-  },
   "license": "MIT",
   "privacyPolicyUrl": "https://www.outdoo.ai/privacy-policy",
   "displayName": "Outdoo AI",
