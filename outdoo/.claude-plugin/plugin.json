@@ -1,6 +1,6 @@
 {
   "name": "outdoo",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Ask Claude about your Outdoo AI roleplay training, team coaching, customer calls and CRM pipeline. Read-only.",
   "author": {
     "name": "Outdoo AI",
@@ -18,5 +18,6 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://www.outdoo.ai/privacy-policy",
   "displayName": "Outdoo AI",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/Outdoo-AI/outdoo-claude-plugin"
 }
