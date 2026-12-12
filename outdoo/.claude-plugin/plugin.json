@@ -1,6 +1,6 @@
 {
   "name": "outdoo",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Ask Claude about your Outdoo AI roleplay training, team coaching, customer calls and CRM pipeline. Read-only.",
   "author": {
     "name": "Outdoo AI",
@@ -16,10 +16,7 @@
     "crm-pipeline"
   ],
   "license": "MIT",
-  "documentationUrl": "https://help.outdoo.ai/en/article/install-the-outdoo-ai-plugin-for-claude",
-  "supportUrl": "https://help.outdoo.ai",
   "privacyPolicyUrl": "https://www.outdoo.ai/privacy-policy",
-  "termsOfServiceUrl": "https://www.outdoo.ai/terms-of-service",
   "displayName": "Outdoo AI",
   "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/Outdoo-AI/outdoo-claude-plugin"
