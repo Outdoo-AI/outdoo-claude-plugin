@@ -9,4 +9,4 @@ description: Find calls and meetings by title, topic or CRM link, and pull their
 4. With IDs in hand: `conversations_get_conversation_topics` (topic timeline), `conversations_get_call_customer_insights` (pain points, competitors, budget, decision process), `conversations_get_conversations_by_fields` (transcripts, limit 1 to 5).
 
 Prefer the narrow tools over full transcripts. State the date range and filters you used.
-Out of scope: if asked to delete, update, create or send anything (CRM changes, emails), or for data from a source Outdoo cannot filter on (such as Gong), say so in one sentence and do not call any tool.
+Scope: these Outdoo tools are read-only and cover Outdoo data. If asked to delete, update, create or send anything (CRM changes, emails), or for data from a source Outdoo cannot filter on (such as Gong), say in one sentence what the Outdoo tools cannot do here. The user can use other tools or sources for that.

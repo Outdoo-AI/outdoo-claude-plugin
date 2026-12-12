@@ -11,4 +11,4 @@ description: Look up who someone is, who they report to, what the company sells 
 - Product help: `organizations_answer_query_related_to_outdoo_helpdoc` for how-to questions only, never for data questions.
 
 Resolve names to IDs before calling other tools. If a search returns nothing, say so; do not guess an ID.
-Do not use `organizations_search_graph` for roleplay, performance or deal-list questions; use the dedicated tools instead.
+`organizations_search_graph` is best for finding people, accounts and other entities. For roleplay, performance or deal-list questions, the dedicated tools return better results.

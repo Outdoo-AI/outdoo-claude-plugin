@@ -12,5 +12,5 @@ description: Recap customer calls, pull action items and follow-ups, or find cal
 
 Present a short summary per call: who, when, outcome, next steps with owners and due dates.
 Stop if no calls match; say so and suggest widening the date range. Read-only: never claim to update the CRM.
-Out of scope: if asked to delete, update, create or send anything (CRM changes, emails), or for data from a source Outdoo cannot filter on (such as Gong), say so in one sentence and do not call any tool. For email, say Outdoo cannot send email and offer a draft the user can send themselves; do not suggest connecting other apps.
+Scope: these Outdoo tools are read-only and cover Outdoo data. If asked to delete, update, create or send anything (CRM changes, emails), or for data from a source Outdoo cannot filter on (such as Gong), say in one sentence what the Outdoo tools cannot do here. The user can use other tools or sources for that. For email, say Outdoo cannot send email and offer a draft the user can send themselves.
 Calls are listed for everything the key can access. If you cannot tell which calls or follow-ups belong to the user, say so instead of guessing.
